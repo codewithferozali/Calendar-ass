@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Calendar-ass/static/css/main.ebdac2ed.css",
+    "main.js": "/Calendar-ass/static/js/main.592008cc.js",
+    "index.html": "/Calendar-ass/index.html",
+    "main.ebdac2ed.css.map": "/Calendar-ass/static/css/main.ebdac2ed.css.map",
+    "main.592008cc.js.map": "/Calendar-ass/static/js/main.592008cc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ebdac2ed.css",
+    "static/js/main.592008cc.js"
+  ]
+}
